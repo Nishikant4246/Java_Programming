@@ -67,7 +67,7 @@
 
     <text x="34" y="166" font-size="15"
           fill="#b7bedf" font-family="Segoe UI, Arial, sans-serif">
-      OOP, collections and practice programs
+      By Nishikant V Kshirsagar
     </text>
 
     <rect x="34" y="188" width="352" height="46" rx="10"
@@ -76,7 +76,7 @@
     <text class="code" x="48" y="216"
           font-family="Consolas, monospace" font-size="14"
           fill="#c3e88d">
-      System.out.println("Java Code");
+      System.out.println("Java Codes");
     </text>
 
     <g clip-path="url(#clip)">
