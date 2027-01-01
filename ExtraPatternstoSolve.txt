@@ -1,0 +1,227 @@
+
+1. The Concentric Number Square (HackerRank Classic)
+
+text
+4 4 4 4 4 4 4
+4 3 3 3 3 3 4
+4 3 2 2 2 3 4
+4 3 2 1 2 3 4
+4 3 2 2 2 3 4
+4 3 3 3 3 3 4
+4 4 4 4 4 4 4
+Use code with caution.
+
+2. Spiral Matrix Number Pattern
+
+text
+1  2  3  4
+12 13 14 5
+11 16 15 6
+10 9  8  7
+Use code with caution.
+
+3. Snake / Zig-Zag Number Matrix
+
+text
+1  2  3  4
+8  7  6  5
+9  10 11 12
+16 15 14 13
+Use code with caution.
+
+4. Diagonal Zig-Zag Number Fill
+
+text
+1  2  6  7
+3  5  8  13
+4  9  12 14
+10 11 15 16
+Use code with caution.
+
+5. Column-Major Diagonal Number Triangle
+
+text
+5
+9  4
+12 8  3
+14 11 7 2
+15 13 10 6 1
+Use code with caution.
+
+6. Pascal's Triangle
+
+text
+      1
+     1 1
+    1 2 1
+   1 3 3 1
+  1 4 6 4 1
+Use code with caution.
+
+7. Symmetric Number Palindrome Pyramid
+
+text
+        1
+      2 3 2
+    3 4 5 4 3
+  4 5 6 7 6 5 4
+5 6 7 8 9 8 7 6 5
+Use code with caution.
+
+8. Butterfly Star Pattern
+
+text
+*        *
+**      **
+***    ***
+****  ****
+**********
+****  ****
+***    ***
+**      **
+*        *
+Use code with caution.
+
+9. Hollow Diamond Inscribed in a Rectangle
+
+text
+**********
+****  ****
+***    ***
+**      **
+*        *
+*        *
+**      **
+***    ***
+****  ****
+**********
+Use code with caution.
+
+10. Hollow Hourglass Star Pattern
+
+text
+*********
+ *     *
+  *   *
+   * *
+    *
+   * *
+  *   *
+ *     *
+*********
+Use code with caution.
+
+11. Heart Star Pattern
+
+text
+  ***     ***
+ *****   *****
+******* *******
+ *************
+  ***********
+   *********
+    *******
+     *****
+      ***
+       *
+Use code with caution.
+
+12. Swastika / Cross-Pinwheel Pattern
+
+text
+*   ****
+*   *
+*   *
+********
+    *  *
+    *  *
+****   *
+Use code with caution.
+
+13. Concentric Hollow Squares (Box-in-Box)
+
+text
+*********
+*       *
+* ***** *
+* *   * *
+* * * * *
+* *   * *
+* ***** *
+*       *
+*********
+Use code with caution.
+
+14. Zig-Zag Wave Pattern (3-Row Rail Fence)
+
+text
+  *       *       *
+ * *     * *     * *
+*   *   *   *   *   *
+Use code with caution.
+
+15. X-Cross Number Pattern
+
+text
+1       1
+ 2     2
+  3   3
+   4 4
+    5
+   4 4
+  3   3
+ 2     2
+1       1
+Use code with caution.
+
+16. Alphabetic Palindrome Pyramid
+
+text
+      A
+    A B A
+  A B C B A
+A B C D C B A
+Use code with caution.
+
+17. Mirror Image Number Hourglass
+
+text
+1 2 3 4
+ 2 3 4
+  3 4
+   4
+  3 4
+ 2 3 4
+1 2 3 4
+Use code with caution.
+
+18. Double-Sided Staircase with Inner Numbers
+
+text
+1      1
+12    21
+123  321
+12344321
+Use code with caution.
+
+19. Trapezium Number Pattern
+
+1*2*3*4*17*18*19*20
+  5*6*7*14*15*16
+    8*9*12*13
+      10*11
+Use code with caution.
+
+20. Binary Matrix Ring Pattern (Alternating 1s and 0s)
+
+text
+1 1 1 1 1
+1 0 0 0 1
+1 0 1 0 1
+1 0 0 0 1
+1 1 1 1 1
+Use code with caution.
+If you'd like, let me know:
+• Which pattern number(s) you want to build first
+• Whether you want the step-by-step row/column formula or the complete Java code
+I can walk you through the logic for any of them.
