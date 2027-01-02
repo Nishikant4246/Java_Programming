@@ -14,7 +14,7 @@ class MonthsProgram{
 				int num = sc.nextInt();
 				switch(num){
 					case 1: 
-					        System.out.println("1st Month of Year Buddy: January");
+					        System.out.println("1st Month of Year 0f 2027 Buddy: January");
 			                System.out.println("Total Days: 31");
 			                System.out.println("Important Days (Maharashtra): 14 Jan - Makar Sankranti, 26 Jan - Republic Day");
 			                break;
